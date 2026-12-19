@@ -6,6 +6,10 @@ A responsive developer portfolio profile card built with HTML5, CSS3, and vanill
 
 No build tools or dependencies are required. Clone or download this repository, then open `index.html` in a modern web browser. The Google Fonts used by the page load when an internet connection is available; system font fallbacks are included.
 
+## Screenshot
+<img width="1917" height="937" alt="image" src="https://github.com/user-attachments/assets/393f812b-98f5-4465-9c1f-6b9392e384e8" />
+
+
 ## Project structure
 
 ```text
